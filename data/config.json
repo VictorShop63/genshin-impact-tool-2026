@@ -1,0 +1,15 @@
+{
+  "build": "67rv-911aa6",
+  "stack": [
+    "typescript",
+    "lua",
+    "python"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 802,
+  "rev": "wq2u-2d69"
+}
