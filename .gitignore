@@ -1,0 +1,7 @@
+# 67rv-911aa6
+*.tsbuildinfo
+node_modules/
+luac.out
+.venv/
+*.luac
+# rf27-6548
